@@ -65,7 +65,7 @@ Companions are separate, installable **`.dsmod.zip` packages**, one per game, so
 | 41 | [Pokémon Mystery Dungeon: Rescue Team DX](https://github.com/igawa6/eden-duo-companions#pokemon-mystery-dungeon-rescue-team-dx) | `01003D200BAA2000` | 1.0.0 to 1.0.2 | ⭐<br><a href="https://github.com/TorchicIsla"><img src="https://img.shields.io/badge/TorchicIsla-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="TorchicIsla"></a> |
 | 42 | [Mario & Luigi: Brothership](https://github.com/igawa6/eden-duo-companions#mario--luigi-brothership) | `01006D0017F7A000` | 1.0.1 | ⭐<br><a href="https://ko-fi.com/fabvx"><img src="https://img.shields.io/badge/fabvx-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Support fabvx on Ko-fi"></a> |
 | 43 | [Metroid Prime Remastered](https://github.com/igawa6/eden-duo-companions#metroid-prime-remastered) | `010012101468C000` | 1.0.0 | ⭐<br><a href="https://github.com/dhjohn0"><img src="https://img.shields.io/badge/dhjohn0-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="dhjohn0"></a> |
-| 44 | [The Legend of Zelda: Tears of the Kingdom Purah Pad](https://github.com/igawa6/eden-duo-companions#the-legend-of-zelda-tears-of-the-kingdom-purah-pad) | `0100F2C0115B6000` | 1.0.0 – 1.2.0 | ⭐<br><a href="https://ko-fi.com/sickops"><img src="https://img.shields.io/badge/Sickops-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Support Sickops on Ko-fi"></a> |
+| 44 | [The Legend of Zelda: Tears of the Kingdom Purah Pad](https://github.com/igawa6/eden-duo-companions#the-legend-of-zelda-tears-of-the-kingdom-purah-pad) | `0100F2C0115B6000` | 1.2.0, 1.4.3 | ⭐<br><a href="https://ko-fi.com/sickops"><img src="https://img.shields.io/badge/Sickops-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Support Sickops on Ko-fi"></a> |
 | 45 | [Xenoblade Chronicles 3](https://github.com/igawa6/eden-duo-companions#xenoblade-chronicles-3) | `010074F013262000` | 2.2.0 | ⭐<br><a href="https://github.com/arlomonroe"><img src="https://img.shields.io/badge/arlomonroe-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="arlomonroe"></a> |
 | 46 | [FINAL FANTASY VI (Pixel Remaster)](https://github.com/igawa6/eden-duo-companions#final-fantasy-vi-pixel-remaster) | `0100AA001415E000` | update v458752 | ⭐<br><a href="https://github.com/blocker-3"><img src="https://img.shields.io/badge/blocker--3-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="blocker-3"></a> |
 | 47 | [Hades II](https://github.com/igawa6/eden-duo-companions#hades-ii) | `0100A00019DE0000` | Base, v655360 | ⭐<br><a href="https://ko-fi.com/sickops"><img src="https://img.shields.io/badge/Sickops-F16061?style=flat-square&logo=ko-fi&logoColor=white" style="vertical-align: middle;" alt="Support Sickops on Ko-fi"></a> |
@@ -194,7 +194,7 @@ For a quiet screen, choose **Icon** or **Black**; choose **Off** to leave it ava
 
 ## Contribute to Another Game
 
-Eden Duo is not limited to the games above. Anyone can write a companion for another game and ship it as a `.dsmod.zip`, without changing or rebuilding the emulator. Runtime 19 gives you pages declared in JSON, plus an optional native module for game data that JSON cannot reach. AI assistance is welcome: let an assistant do the repetitive reverse engineering, then check every value against the game's own screens.
+Eden Duo is not limited to the games above. Anyone can write a companion for another game and ship it as a `.dsmod.zip`, without changing or rebuilding the emulator. Runtime 27 gives you pages declared in JSON, plus an optional native module for game data that JSON cannot reach. AI assistance is welcome: let an assistant do the repetitive reverse engineering, then check every value against the game's own screens.
 
 Start here: [Contribute to Another Game](https://github.com/igawa6/eden-duo-companions/blob/main/docs/CONTRIBUTE.md)
 
@@ -202,12 +202,12 @@ Game-specific module sources, tests and build targets live in [eden-duo-companio
 
 ## Build
 
-Requirements: JDK 17, Android SDK 36, NDK 28.2.13676358, CMake 3.31.6.
+Requirements: JDK 17, Android SDK 36, NDK 30.0.16248370, CMake 3.31.6.
 
 ```sh
 cd src/android
 export ANDROID_HOME=$HOME/Android/Sdk
-export ANDROID_NDK_ROOT=$ANDROID_HOME/ndk/28.2.13676358
+export ANDROID_NDK_ROOT=$ANDROID_HOME/ndk/30.0.16248370
 
 # Local test build ("Eden Duo Dev", installs beside the release build)
 ./gradlew assembleMainlineRelWithDebInfo
